@@ -1,0 +1,5 @@
+/* Ghostty only. With its tab bar tucked away, the bar around the header adds
+   3px of dark grey above and below the silver title bar. Remove both. */
+toolbarview > .top-bar.raised { background-color: #0f222b; box-shadow: none; }
+toolbarview > .top-bar .collapse-spacing { padding-top: 0; padding-bottom: 0; }
+toolbarview > .top-bar .collapse-spacing headerbar { min-height: 46px; }

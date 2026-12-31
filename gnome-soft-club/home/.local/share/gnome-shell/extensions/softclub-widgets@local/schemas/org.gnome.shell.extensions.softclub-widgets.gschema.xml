@@ -1,0 +1,96 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.softclub-widgets" path="/org/gnome/shell/extensions/softclub-widgets/">
+    <key name="pos-x" type="i"><default>-1</default></key>
+    <key name="pos-y" type="i"><default>-1</default></key>
+    <key name="locked" type="b"><default>false</default></key>
+    <key name="show-clock" type="b"><default>true</default></key>
+    <key name="show-date" type="b"><default>true</default></key>
+    <key name="show-battery" type="b"><default>true</default></key>
+    <key name="show-player" type="b"><default>true</default></key>
+    <key name="clock-format" type="s"><default>'system'</default></key>
+    <key name="size" type="s"><default>'medium'</default></key>
+    <key name="look" type="s"><default>'silver'</default></key>
+    <key name="cover" type="s"><default>'label'</default></key>
+    <key name="spin" type="b"><default>true</default></key>
+    <key name="spin-on-battery" type="b"><default>true</default></key>
+    <key name="player-x" type="i"><default>-1</default></key>
+    <key name="player-y" type="i"><default>-1</default></key>
+    <key name="detached" type="b"><default>false</default></key>
+    <key name="clock-style" type="s"><default>'chrome'</default></key>
+    <key name="font" type="s"><default>'nimbus'</default></key>
+    <key name="show-board" type="b"><default>true</default></key>
+    <key name="board-size" type="s"><default>'small'</default></key>
+    <key name="board-x" type="i"><default>-1</default></key>
+    <key name="board-y" type="i"><default>-1</default></key>
+    <key name="show-monitor" type="b"><default>true</default></key>
+    <key name="monitor-size" type="s"><default>'small'</default></key>
+    <key name="monitor-x" type="i"><default>-1</default></key>
+    <key name="monitor-y" type="i"><default>-1</default></key>
+    <key name="show-caption" type="b"><default>true</default></key>
+    <key name="caption-size" type="s"><default>'small'</default></key>
+    <key name="caption-x" type="i"><default>-1</default></key>
+    <key name="caption-y" type="i"><default>-1</default></key>
+    <key name="board-rows" type="i"><range min="2" max="8"/><default>4</default></key>
+    <key name="board-flip" type="b"><default>true</default></key>
+    <key name="monitor-cpu" type="b"><default>true</default></key>
+    <key name="monitor-memory" type="b"><default>true</default></key>
+    <key name="monitor-temperature" type="b"><default>true</default></key>
+    <key name="monitor-seconds" type="i"><range min="1" max="60"/><default>3</default></key>
+    <key name="caption-title" type="s"><default>'Soft Club'</default></key>
+    <key name="caption-line-1" type="s"><default>'35°41′N 139°41′E'</default></key>
+    <key name="caption-line-2" type="s"><default>'Altitude 10 600 m'</default></key>
+    <key name="caption-crosses" type="b"><default>true</default></key>
+    <key name="show-osd" type="b"><default>true</default></key>
+    <key name="photos" type="b"><default>true</default></key>
+    <key name="photos-previous" type="as"><default>[]</default></key>
+    <key name="morning-start" type="i"><range min="0" max="23"/><default>5</default></key>
+    <key name="morning-photo" type="s"><default>'~/Pictures/softclub/softclub-towers.jpg'</default></key>
+    <key name="noon-start" type="i"><range min="0" max="23"/><default>10</default></key>
+    <key name="noon-photo" type="s"><default>'~/Pictures/softclub/softclub-clouds.jpg'</default></key>
+    <key name="evening-start" type="i"><range min="0" max="23"/><default>16</default></key>
+    <key name="evening-photo" type="s"><default>'~/Pictures/softclub/softclub-wing.jpg'</default></key>
+    <key name="night-start" type="i"><range min="0" max="23"/><default>19</default></key>
+    <key name="night-photo" type="s"><default>'~/Pictures/softclub/softclub-lights.jpg'</default></key>
+    <key name="silver-cursor" type="b"><default>true</default></key>
+    <key name="silver-cursor-previous" type="as"><default>[]</default></key>
+    <key name="ui-sounds" type="b"><default>true</default></key>
+    <key name="sounds-mode" type="s"><default>'minimal'</default></key>
+    <key name="show-weather" type="b"><default>true</default></key>
+    <key name="weather-size" type="s"><default>'small'</default></key>
+    <key name="weather-x" type="i"><default>-1</default></key>
+    <key name="weather-y" type="i"><default>-1</default></key>
+    <key name="weather-unit" type="s"><default>'c'</default></key>
+    <key name="weather-place" type="(sdd)"><default>('', 0, 0)</default></key>
+    <key name="show-timer" type="b"><default>true</default></key>
+    <key name="timer-size" type="s"><default>'medium'</default></key>
+    <key name="timer-x" type="i"><default>-1</default></key>
+    <key name="timer-y" type="i"><default>-1</default></key>
+    <key name="timer-finish" type="s"><choices><choice value="match"/><choice value="silver"/><choice value="dark"/></choices><default>'match'</default></key>
+    <key name="focus-minutes" type="i"><range min="1" max="99"/><default>25</default></key>
+    <key name="break-minutes" type="i"><range min="1" max="99"/><default>5</default></key>
+    <key name="long-break-minutes" type="i"><range min="1" max="99"/><default>15</default></key>
+    <key name="timer-auto" type="b"><default>false</default></key>
+    <key name="timer-chime" type="b"><default>true</default></key>
+    <key name="show-pager" type="b"><default>true</default></key>
+    <key name="pager-finish" type="s"><choices><choice value="match"/><choice value="silver"/><choice value="dark"/></choices><default>'match'</default></key>
+    <key name="pager-size" type="s"><default>'medium'</default></key>
+    <key name="pager-sound" type="b"><default>true</default></key>
+    <key name="pager-tone" type="s"><choices><choice value="beeps"/><choice value="tune"/><choice value="warble"/><choice value="steps"/><choice value="scale"/><choice value="long"/></choices><default>'beeps'</default></key>
+    <key name="scenes" type="b"><default>false</default></key>
+    <key name="scene" type="s"><choices><choice value="auto"/><choice value="day"/><choice value="night"/></choices><default>'auto'</default></key>
+    <key name="weather-finish" type="s"><choices><choice value="match"/><choice value="silver"/><choice value="dark"/></choices><default>'silver'</default></key>
+    <key name="monitor-finish" type="s"><choices><choice value="match"/><choice value="silver"/><choice value="dark"/></choices><default>'silver'</default></key>
+    <key name="show-phone" type="b"><default>true</default></key>
+    <key name="phone-size" type="s"><choices><choice value="small"/><choice value="medium"/><choice value="large"/></choices><default>'medium'</default></key>
+    <key name="phone-shortcut" type="as"><default>['&lt;Super&gt;z']</default></key>
+    <key name="phone-apps" type="as"><default>[]</default></key>
+    <key name="case-switcher" type="b"><default>true</default></key>
+    <key name="switcher-layout" type="s"><choices><choice value="drive"/><choice value="row"/><choice value="box"/></choices><default>'drive'</default></key>
+    <key name="outline-icons" type="b"><default>true</default></key>
+    <key name="show-notes" type="b"><default>true</default></key>
+    <key name="notes-size" type="s"><choices><choice value="small"/><choice value="medium"/><choice value="large"/></choices><default>'medium'</default></key>
+    <key name="record-layout" type="s"><choices><choice value="row"/><choice value="fan"/><choice value="crate"/></choices><default>'row'</default></key>
+    <!-- Each record is its spotify: address, name and cover file. -->
+    <key name="records" type="a(sss)"><default>[]</default></key>
+  </schema>
+</schemalist>

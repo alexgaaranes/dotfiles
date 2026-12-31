@@ -1,27 +1,21 @@
-# Fanta Red (Hyprland Dotfiles)
-An **EVA-02** themed dotfiles for **Hyprland**. <br><br>
+# Dotfiles
+My **Arch Linux** dotfiles. Each setup has its own folder and its own README. <br><br>
 
-### Images<br>
+### Setups<br>
 
-*clear*<br>
-<img src="./images/screenshot1.png" width=750px>
+[**Soft Club**](./gnome-soft-club/README.md) (GNOME): Gen X Soft Club theme with desktop widgets<br>
+<a href="./gnome-soft-club/README.md"><img src="./gnome-soft-club/images/desktop.png" alt="Soft Club desktop" width=750px></a>
 <br><br>
-with *floating windows*<br>
-<img src="./images/screenshot2.png" width=750px>
+[**Fanta Red**](./hyprland/README.md) (Hyprland): EVA-02 theme<br>
+<a href="./hyprland/README.md"><img src="./hyprland/images/screenshot1.png" alt="Fanta Red desktop" width=750px></a>
 <hr>
 
-## Utils
+## Catalog
 
-```
-- hyprland
-- waybar
-- cava
-- kitty
-- neofetch
-- nvim
-- wlogout
-- wofi
-```
+| Setup | Desktop | Terminal | Folder |
+|---|---|---|---|
+| [Soft Club](./gnome-soft-club/README.md) | GNOME 51, own extension | ghostty, tmux, nvim | [`gnome-soft-club`](./gnome-soft-club) |
+| [Fanta Red](./hyprland/README.md) | Hyprland, waybar, wofi, wlogout | kitty, nvim | [`hyprland`](./hyprland) |
 
 ## Hardware Info
 
@@ -41,10 +35,4 @@ with *floating windows*<br>
 
 ## Credits
 
-- <a href="https://www.wallpaperflare.com/white-cross-digital-illustration-evangelion-neon-genesis-evangelion-wallpaper-zqvt">Wallpaper</a>
-
-### Inspirations
-- https://github.com/RUNFUNRUN/dotfiles
-- https://github.com/Aylur/dotfiles
-- https://github.com/shub39/dotfiles
-
+Wallpapers, photos, icons, sounds and inspirations are credited in each setup's README.

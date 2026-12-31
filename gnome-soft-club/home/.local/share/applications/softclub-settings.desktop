@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Soft Club
+Comment=Turn the desktop widgets on or off and change them
+Exec=gnome-extensions prefs softclub-widgets@local
+Icon=preferences-desktop-theme
+Categories=Settings;
+Keywords=widgets;clock;spotify;wallpaper;sounds;
+StartupNotify=false

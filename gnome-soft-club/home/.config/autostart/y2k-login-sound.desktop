@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Y2K login sound
+Exec=/home/rednuerocs/.local/bin/y2k-login-sound

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="167" viewBox="0 0 128 167">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fa5b2"/><stop offset=".25" stop-color="#2f6070"/><stop offset=".85" stop-color="#1a3e4b"/><stop offset="1" stop-color="#37697a"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="32"><stop offset="0" stop-color="#0a232d" stop-opacity="0"/><stop offset="1" stop-color="#0a232d" stop-opacity=".45"/></linearGradient>
+<filter id="f" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.7"/></filter>
+</defs>
+<rect x="4.5" y="8" width="119" height="154.5" rx="15" fill="url(#s)" filter="url(#f)"/>
+<g transform="translate(4 0)">
+<rect x=".75" y=".75" width="118.5" height="158.5" rx="15" fill="url(#b)" stroke="#0f2a35" stroke-width="1.5"/>
+<path d="M3 16A13 13 0 0 1 16 3H104A13 13 0 0 1 117 16V30H3Z" fill="url(#g)"/>
+<rect x="2.25" y="2.25" width="115.5" height="155.5" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+#!/bin/sh
+# Soft Club colours for Spotify. Close Spotify first.
+#   spotify-softclub on    put the colours on, also after a Spotify update
+#   spotify-softclub off   back to Spotify's own look
+sp="$HOME/.local/share/spicetify/spicetify"
+if pgrep -x spotify >/dev/null; then echo "Close Spotify first."; exit 1; fi
+case "$1" in
+    on)
+        # Already coloured: put the original back first, then colour it again.
+        [ -f /opt/spotify/Apps/xpui.spa ] || "$sp" -n restore || exit 1
+        exec "$sp" -n backup apply ;;
+    off) exec "$sp" -n restore ;;
+    *) echo "Use: spotify-softclub on  or  spotify-softclub off"; exit 1 ;;
+esac

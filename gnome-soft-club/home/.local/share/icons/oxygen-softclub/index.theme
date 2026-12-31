@@ -1,0 +1,16 @@
+[Icon Theme]
+Name=Oxygen Soft Club
+Inherits=oxygen,Adwaita,hicolor
+Directories=128x128/places,128x128/apps
+
+[128x128/places]
+Size=128
+MinSize=16
+MaxSize=512
+Type=Scalable
+
+[128x128/apps]
+Size=128
+MinSize=16
+MaxSize=512
+Type=Scalable
