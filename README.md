@@ -4,7 +4,7 @@ My **Arch Linux** dotfiles. Each setup has its own folder and its own README. <b
 ### Setups<br>
 
 [**Soft Club**](./gnome-soft-club/README.md) (GNOME): Gen X Soft Club theme with desktop widgets<br>
-<a href="./gnome-soft-club/README.md"><img src="./gnome-soft-club/home/Pictures/softclub/softclub-wing.jpg" alt="Soft Club wallpaper" width=750px></a>
+<a href="./gnome-soft-club/README.md"><img src="./gnome-soft-club/images/desktop.png" alt="Soft Club desktop" width=750px></a>
 <br><br>
 [**Fanta Red**](./hyprland/README.md) (Hyprland): EVA-02 theme<br>
 <a href="./hyprland/README.md"><img src="./hyprland/images/screenshot1.png" alt="Fanta Red desktop" width=750px></a>

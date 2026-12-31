@@ -3,8 +3,26 @@ A **Gen X Soft Club** themed dotfiles for **GNOME 51**: glossy silver and teal, 
 
 ### Images<br>
 
-*wallpaper*<br>
-<img src="./home/Pictures/softclub/softclub-wing.jpg" width=750px>
+*desktop*<br>
+<img src="./images/desktop.png" width=750px>
+<br><br>
+*floppy disk Alt+Tab*<br>
+<img src="./images/floppy-alt-tab.png" width=750px>
+<br><br>
+*vinyl selector*<br>
+<img src="./images/vinyl-selector.png" width=750px>
+<br><br>
+*widget menu*<br>
+<img src="./images/widget-menu.png" width=450px>
+<br><br>
+*flip phone launcher*<br>
+<img src="./images/flip-phone.png" width=300px>
+<br><br>
+*sticky notes*<br>
+<img src="./images/sticky-notes.png" width=390px>
+<br><br>
+*volume bar*<br>
+<img src="./images/volume.png" width=520px>
 <hr>
 
 ## Widgets
