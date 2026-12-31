@@ -1,0 +1,131 @@
+/* Sizes are in em: the card's font size sets the scale. */
+.softclub-card { font-size: 16px; padding: 1em 1.75em 1.55em 1.75em; border-image: url("card.svg") 34 24 27 24; box-shadow: none; color: #12303f; }
+.softclub-card.dark { border-image: url("card-dark.svg") 34 24 27 24; color: #f2f8f9; }
+/* Straight on the wallpaper: no glass, and a soft shadow so it stays readable. */
+.softclub-card.bare, .softclub-card.dark.bare { border-image: none; }
+.softclub-card.bare { text-shadow: 0 1px 3px rgba(255, 255, 255, 0.7); }
+.softclub-card.dark.bare { text-shadow: 0 1px 4px rgba(6, 32, 42, 0.9); }
+.softclub-time { font-family: "Nimbus Sans", sans-serif; font-weight: bold; font-size: 4.875em; letter-spacing: -4px; color: #17404f; }
+.softclub-time.wide { font-family: "Michroma", "Nimbus Sans", sans-serif; font-weight: normal; font-size: 3.6em; letter-spacing: 0; }
+.softclub-ascii { font-family: "Liberation Mono", monospace; font-weight: bold; font-size: 0.5em; color: #17404f; padding: 0.6em 0; }
+.dark .softclub-ascii { color: #eafafc; }
+.softclub-chrome { margin: 0.35em 0 0.55em 0; }
+.softclub-suffix { font-size: 1.375em; font-weight: bold; color: #d9541e; padding: 0 0 0.64em 0.45em; }
+.softclub-date { font-size: 1.125em; font-weight: bold; }
+.softclub-battery { padding-top: 0.875em; spacing: 0.375em; }
+.softclub-track { background-color: #93adb5; border-radius: 5px; }
+.softclub-fill { border-radius: 5px; background-gradient-direction: vertical; background-gradient-start: #7fc4cf; background-gradient-end: #1f6273; }
+.softclub-status { font-size: 0.875em; color: #2d5160; }
+.dark .softclub-time, .dark .softclub-date { color: #ffffff; }
+.dark .softclub-suffix { color: #ff9d70; }
+.dark .softclub-status, .dark .softclub-artist { color: #cfe0e4; }
+.dark .softclub-track { background-color: #0f2a35; }
+
+.softclub-player { padding-top: 1em; spacing: 0.9em; }
+.softclub-player.alone { padding-top: 0; }
+.softclub-info { spacing: 0.3em; }
+.softclub-title { font-size: 1.0625em; font-weight: bold; }
+.softclub-artist { font-size: 0.875em; color: #2d5160; }
+.softclub-disc { background-image: url("disc.png"); background-size: cover; }
+.softclub-shine { background-image: url("shine.png"); background-size: cover; }
+.softclub-spindle { background-color: #e6eff1; border: 1px solid #12303f; border-radius: 99px; }
+.softclub-label { background-color: #d9541e; }
+.softclub-controls { spacing: 0.5em; padding-top: 0.35em; }
+.softclub-button {
+  color: #12303f; border-radius: 999px; padding: 0.5em; border: 1px solid #8eaab2;
+  background-gradient-direction: vertical; background-gradient-start: #ffffff; background-gradient-end: #a9c1c9;
+  box-shadow: inset 0 1px 0 0 #ffffff;
+}
+.softclub-button StIcon { icon-size: 1.1em; }
+.softclub-button:hover { background-gradient-end: #dbe7ea; }
+.softclub-button:active { background-gradient-start: #a9c1c9; background-gradient-end: #ffffff; }
+.softclub-button.play { color: #ffffff; border-color: #17404f; background-gradient-start: #6fb3bf; background-gradient-end: #1f6273; }
+.softclub-button.play:hover { background-gradient-start: #80c2cd; background-gradient-end: #287184; }
+
+/* Drawn pieces: the board uses the glass card, these two bring their own body. */
+.softclub-player-body { border-radius: 1em; box-shadow: 0 4px 10px 0 rgba(10, 35, 45, 0.45); }
+.softclub-plain { padding: 0; }
+
+/* Pager notifications */
+.softclub-pager { font-size: 16px; }
+.softclub-pager-face { background-image: url("pager-silver.png"); background-size: cover; }
+.dark .softclub-pager-face { background-image: url("pager-dark.png"); }
+.softclub-pager-key { border-radius: 14px; }
+.softclub-pager-key:hover { background-color: rgba(255, 255, 255, 0.16); }
+.softclub-pager-key:active { background-color: rgba(255, 255, 255, 0.3); }
+.softclub-pager-more { padding: 0.8em 1em; spacing: 0.7em; border-radius: 1.1em; border: 1px solid #6d8993; color: #12303f; background-gradient-direction: vertical; background-gradient-start: #f4f8f9; background-gradient-end: #c3d2d7; }
+.dark .softclub-pager-more { border-color: #0f2a35; color: #f2f8f9; background-gradient-start: #2f6070; background-gradient-end: #1a3e4b; }
+.softclub-pager-actions { spacing: 0.5em; }
+.softclub-pager-action { padding: 0.5em 0.9em; font-weight: bold; }
+
+/* Flip phone */
+.softclub-phone-whole { background-image: url("phone-silver.png"); background-size: cover; }
+.dark .softclub-phone-whole { background-image: url("phone-dark.png"); }
+.softclub-phone-base { background-image: url("phone-base-silver.png"); background-size: cover; }
+.dark .softclub-phone-base { background-image: url("phone-base-dark.png"); }
+.softclub-phone-top { background-image: url("phone-top-silver.png"); background-size: cover; }
+.dark .softclub-phone-top { background-image: url("phone-top-dark.png"); }
+.softclub-phone-lid { background-image: url("phone-lid-silver.png"); background-size: cover; }
+.dark .softclub-phone-lid { background-image: url("phone-lid-dark.png"); }
+.softclub-phone-key { border-radius: 8px; }
+.softclub-phone-key:hover { background-color: rgba(174, 240, 251, 0.28); }
+.softclub-phone-key:active { background-color: rgba(174, 240, 251, 0.55); }
+
+/* Floppy disk window switcher */
+.softclub-cases { background-color: rgba(10, 35, 45, 0.58); }
+.softclub-floppy, .softclub-floppy-small, .softclub-floppy-drive { background-size: cover; }
+.softclub-floppy.ice { background-image: url("floppy-ice.png"); }
+.softclub-floppy-small.ice { background-image: url("floppy-ice-small.png"); }
+.softclub-floppy.coral { background-image: url("floppy-coral.png"); }
+.softclub-floppy-small.coral { background-image: url("floppy-coral-small.png"); }
+.softclub-floppy.ink { background-image: url("floppy-ink.png"); }
+.softclub-floppy-small.ink { background-image: url("floppy-ink-small.png"); }
+.softclub-floppy.teal { background-image: url("floppy-teal.png"); }
+.softclub-floppy-small.teal { background-image: url("floppy-teal-small.png"); }
+.softclub-floppy.mint { background-image: url("floppy-mint.png"); }
+.softclub-floppy-small.mint { background-image: url("floppy-mint-small.png"); }
+.softclub-floppy-drive.silver { background-image: url("drive-silver.png"); }
+.softclub-floppy-drive.dark { background-image: url("drive-dark.png"); }
+.softclub-floppy-shade { border-radius: 14px; box-shadow: 0 10px 18px 0 rgba(10, 35, 45, 0.6); }
+.softclub-floppy-head { spacing: 0.85em; border-bottom: 2px solid #3f8a9a; }
+.softclub-floppy-title { font-family: "Michroma", sans-serif; font-size: 1.6em; color: #12303f; }
+.softclub-floppy-app { border-radius: 0.75em; border: 1px solid rgba(255, 255, 255, 0.25); background-color: rgba(10, 35, 45, 0.4); }
+.softclub-floppy-app:hover { border-color: #ffffff; }
+.softclub-floppy-app.on { border-color: #ffffff; background-color: rgba(255, 255, 255, 0.35); }
+
+/* Flip phone search */
+.softclub-find { background-color: rgba(18, 48, 63, 0.6); }
+.softclub-find-box { border-radius: 0.8em; padding: 0 0.6em; background-color: #f4f8f9; color: #12303f; font-weight: bold; }
+.softclub-find-row { border-radius: 0.45em; border: 1px solid rgba(0, 0, 0, 0); color: #ffffff; text-align: left; }
+.softclub-find-row.on { border-color: #ffffff; color: #12303f; background-gradient-direction: vertical; background-gradient-start: #e9f3f5; background-gradient-end: #b9d3da; }
+.softclub-find-title { font-weight: bold; }
+.softclub-find-note { color: #ffffff; }
+.softclub-phone-glow { border-radius: 8px; background-color: rgba(174, 240, 251, 0.6); }
+
+/* Sticky notes */
+.softclub-paper.p1 { background-image: url("note-1.jpg"); }
+.softclub-paper.p2 { background-image: url("note-2.jpg"); }
+.softclub-paper.p3 { background-image: url("note-3.jpg"); }
+.softclub-paper-shade { background-color: #b9ccd2; box-shadow: 0 6px 9px 0 rgba(10, 35, 45, 0.55); }
+.softclub-note { padding: 0.9em 1.05em; spacing: 0.15em; min-height: 9.5em; color: #12303f; }
+.softclub-note-head { spacing: 0.2em; }
+.softclub-note-title { font-family: "Michroma", sans-serif; font-size: 0.95em; text-align: left; padding: 0.3em 0; }
+.softclub-note-tool { padding: 0.4em; border-radius: 99px; }
+.softclub-note-tool StIcon { icon-size: 1em; }
+.softclub-note-tool:hover { background-color: rgba(255, 255, 255, 0.35); }
+.softclub-note-row { padding: 0.3em 0.2em; border-radius: 6px; }
+.softclub-note-row:hover { background-color: rgba(255, 255, 255, 0.22); }
+.softclub-note-line { spacing: 0.6em; }
+.softclub-note-more { font-size: 0.9em; }
+.softclub-tick { width: 1em; height: 1em; border: 1px solid; border-radius: 4px; }
+.softclub-tick StIcon { icon-size: 0.85em; }
+.softclub-note-entry { padding: 0 0.7em; border-radius: 10px; border: 2px solid #3f8a9a; color: #12303f; caret-color: #12303f; selection-background-color: #7fc4cf; background-color: #f4f8f9; }
+
+/* Vinyl selector */
+.softclub-dim { background-color: rgba(10, 35, 45, 0.55); }
+
+/* Name of the highlighted record or window, like the wallpaper caption */
+.softclub-nametag { color: #ffffff; spacing: 0.35em; }
+.softclub-nametag-title { font-family: "Michroma", sans-serif; font-size: 1.35em; text-shadow: 0 1px 4px rgba(10, 35, 45, 0.9); }
+.softclub-nametag-line { height: 1px; background-color: rgba(255, 255, 255, 0.75); }
+.softclub-nametag-small { font-size: 1em; text-shadow: 0 1px 4px rgba(10, 35, 45, 0.9); }

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Digicam
+Comment=Take photos and short movies with an early-2000s look
+Exec=/usr/bin/python3 -B /home/rednuerocs/.local/share/softclub-digicam/digicam.py
+Icon=/home/rednuerocs/.local/share/icons/hicolor/256x256/apps/local.softclub.Digicam.png
+Terminal=false
+Categories=AudioVideo;Photography;
+Keywords=camera;webcam;photo;video;selfie;
+StartupWMClass=local.softclub.Digicam

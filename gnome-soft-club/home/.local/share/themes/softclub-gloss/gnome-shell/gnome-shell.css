@@ -1,0 +1,139 @@
+@import url("resource:///org/gnome/shell/theme/gnome-shell-light.css");
+
+/* Top bar and dock */
+#panel { background-color: #1f4756; border-image: url("panel.svg") 2 2 2 2; box-shadow: none; }
+#panel .panel-button, #panel .panel-button.clock-display { color: #ffffff; }
+/* Same lettering as the wallpaper caption: Michroma, white, a soft dark line below */
+#panel .panel-button { font-family: "Michroma", "Nimbus Sans", sans-serif; font-weight: normal; font-size: 0.9em; text-shadow: 0 1px 1px rgba(10, 35, 45, 0.8); }
+#panel .panel-button.clock-display .clock { font-weight: normal; }
+#panel .panel-button#panelActivities .workspace-dot { background-color: #ffffff; }
+#panel:overview, #panel.unlock-screen, #panel.login-screen { background-color: transparent; border-image: none; }
+#dash .dash-background, #dashtodockContainer #dash .dash-background { background-color: transparent; border-image: url("dock.svg") 16 16 16 16; border: none; box-shadow: none; }
+
+/* Every menu that opens: glossy glass panel */
+.popup-menu-content, .candidate-popup-content, .quick-settings, .datemenu-popover {
+  background-color: transparent; border: none; border-radius: 16px;
+  border-image: url("menu-soft.svg") 34 24 27 24;
+  box-shadow: none; color: #12303f;
+}
+/* The soft shadow is part of menu-soft.svg, so padding leaves room for it: 4px sides, 7px bottom */
+.popup-menu-content, .candidate-popup-content { padding: 9px 13px 16px 13px; }
+.quick-settings { padding: 18px 22px 25px 22px; }
+
+/* Rows */
+.popup-menu-item { color: #12303f; border-radius: 8px; }
+.popup-menu-item:hover, .popup-menu-item:selected, .popup-menu-item:focus, .popup-menu-item:active {
+  color: #ffffff;
+  background-gradient-direction: vertical; background-gradient-start: #6fb3bf; background-gradient-end: #246a7b;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+}
+.popup-menu-item:insensitive { color: rgba(18, 48, 63, 0.55); background-gradient-direction: none; box-shadow: none; }
+.popup-menu-item:checked { border-radius: 8px 8px 0 0 !important; }
+.popup-sub-menu { background-color: rgba(255, 255, 255, 0.5); border: 1px solid #a5bcc3; border-radius: 0 0 8px 8px; }
+.popup-separator-menu-item .popup-separator-menu-item-separator { background-color: #8eaab2; }
+
+/* Quick settings buttons */
+.quick-toggle, .quick-toggle-has-menu .quick-toggle-menu-button, .quick-settings-system-item .icon-button, .quick-settings-system-item .power-item {
+  color: #12303f;
+  background-gradient-direction: vertical; background-gradient-start: #ffffff; background-gradient-end: #b3c9d0;
+  box-shadow: inset 0 1px 0 0 #ffffff;
+}
+.quick-toggle:hover, .quick-toggle-has-menu .quick-toggle-menu-button:hover, .quick-settings-system-item .icon-button:hover {
+  color: #12303f; background-gradient-start: #ffffff; background-gradient-end: #cfe0e4;
+}
+.quick-toggle:active, .quick-toggle-has-menu .quick-toggle-menu-button:active, .quick-settings-system-item .icon-button:active {
+  color: #12303f; background-gradient-start: #a9c1c9; background-gradient-end: #dbe7ea;
+}
+.quick-toggle:checked, .quick-toggle-has-menu .quick-toggle-menu-button:checked {
+  color: #ffffff; background-gradient-start: #6fb3bf; background-gradient-end: #1f6273;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.7);
+}
+.quick-toggle:checked:hover, .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
+  color: #ffffff; background-gradient-start: #80c2cd; background-gradient-end: #287184;
+}
+
+/* Sliders and switches */
+.slider {
+  -barlevel-height: 7px; -barlevel-background-color: #93adb5; -barlevel-active-background-color: #2b7587;
+}
+.toggle-switch { background-color: #93adb5; }
+.toggle-switch:checked { background-gradient-direction: vertical; background-gradient-start: #6fb3bf; background-gradient-end: #1f6273; }
+
+/* Cards: notifications, events, clocks, weather, Wi-Fi and Bluetooth lists */
+.message, .events-button, .world-clocks-button, .weather-button, .quick-toggle-menu {
+  color: #12303f; border-radius: 10px; border: 1px solid #8eaab2;
+  background-gradient-direction: vertical; background-gradient-start: #ffffff; background-gradient-end: #dce7ea;
+  box-shadow: inset 0 1px 0 0 #ffffff;
+}
+.message:hover, .events-button:hover, .world-clocks-button:hover, .weather-button:hover {
+  color: #12303f; background-gradient-start: #ffffff; background-gradient-end: #eaf2f4;
+}
+
+/* Calendar */
+.calendar .calendar-day, .calendar .calendar-day-heading, .calendar .calendar-month-header .calendar-month-label, .icon-button.flat { background-color: transparent; }
+.calendar .calendar-day:hover, .icon-button.flat:hover { background-color: rgba(43, 117, 135, 0.22); }
+.calendar .calendar-day.calendar-today {
+  background-gradient-direction: vertical; background-gradient-start: #ee8a52; background-gradient-end: #c4430f;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+}
+
+/* Volume pop-up and Alt+Tab, in the darker glass of the top bar */
+.osd-window, .switcher-list, .workspace-switcher, .resize-popup {
+  border: 1px solid #0f2a35;
+  background-gradient-direction: vertical; background-gradient-start: #4d8696; background-gradient-end: #173a48;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.55);
+}
+.switcher-list { border-radius: 16px; }
+
+/* App grid and overview: still image, no blur */
+#overviewGroup { background-color: #2f6576; background-image: url("overview.jpg"); background-size: cover; }
+
+.search-entry, .app-folder-dialog .folder-name-container .folder-name-entry {
+  color: #12303f; border: 1px solid #b9ced4;
+  background-gradient-direction: vertical; background-gradient-start: #ffffff; background-gradient-end: #b9cdd3;
+  box-shadow: inset 0 1px 0 0 #ffffff;
+}
+.search-entry:hover, .search-entry:focus, .app-folder-dialog .folder-name-container .folder-name-entry:hover, .app-folder-dialog .folder-name-container .folder-name-entry:focus {
+  color: #12303f; background-gradient-start: #ffffff; background-gradient-end: #d6e3e7;
+}
+.search-entry StLabel.hint-text { color: rgba(18, 48, 63, 0.75); }
+.search-entry .search-entry-icon { color: #2b5c6a; }
+
+/* App tiles and search results */
+.overview-tile:hover, .overview-tile:focus, .overview-tile:selected, .overview-tile:active, .overview-tile:checked,
+.grid-search-result:hover, .grid-search-result:focus, .grid-search-result:selected, .grid-search-result:active,
+.list-search-result:hover, .list-search-result:focus, .list-search-result:selected, .list-search-result:active,
+.search-provider-icon:hover, .search-provider-icon:focus, .search-provider-icon:selected, .search-provider-icon:active,
+.app-folder-dialog .overview-tile:hover, .app-folder-dialog .overview-tile:focus, .app-folder-dialog .overview-tile:active {
+  color: #ffffff; background-color: rgba(255, 255, 255, 0.22);
+}
+.search-section-content { background-color: rgba(13, 40, 51, 0.55); border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 16px; }
+.list-search-result .list-search-result-description { color: #cfe0e4; }
+
+/* Folders */
+.app-folder {
+  color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 18px;
+  background-gradient-direction: vertical; background-gradient-start: rgba(255, 255, 255, 0.42); background-gradient-end: rgba(255, 255, 255, 0.10);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+}
+.app-folder:hover, .app-folder:focus, .app-folder:active, .app-folder:selected, .app-folder:checked {
+  color: #ffffff; background-gradient-start: rgba(255, 255, 255, 0.55); background-gradient-end: rgba(255, 255, 255, 0.20);
+}
+.app-folder-dialog {
+  border: 1px solid rgba(255, 255, 255, 0.6); border-radius: 28px;
+  background-gradient-direction: vertical; background-gradient-start: #5b93a1; background-gradient-end: #1b414e;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.6);
+}
+.page-navigation-arrow, .app-folder-dialog .page-navigation-arrow { background-color: transparent; }
+.page-navigation-arrow:hover, .page-navigation-arrow:active, .app-folder-dialog .page-navigation-arrow:hover { background-color: rgba(255, 255, 255, 0.22); }
+.workspace-thumbnail-indicator { border: 2px solid #ffffff; }
+
+/* Name labels over the dock and windows */
+.dash-label, .window-caption, .screenshot-ui-tooltip {
+  color: #ffffff; border: 1px solid #b9ced4;
+  background-gradient-direction: vertical; background-gradient-start: #5f9aa8; background-gradient-end: #1f4a59;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.55);
+}
+
+/* The Show Apps dots were white on a white dock */
+#dash .dash-item-container .show-apps .overview-icon, #dashtodockContainer #dash .dash-item-container .show-apps .overview-icon { color: #2b5c6a !important; }

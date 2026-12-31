@@ -1,0 +1,38 @@
+/* Soft Club: brushed silver bars, glassy teal buttons. Colours are in color.ini. */
+
+/* Silver top and player bars. Everything inside them switches to dark
+   lettering on light glass; the rest of the app is untouched. */
+.Root__globalNav, .Root__now-playing-bar {
+  --spice-text: #12303f; --spice-rgb-text: 18,48,63;
+  --spice-subtext: #2d5160; --spice-rgb-subtext: 45,81,96;
+  --spice-main: #eef4f5; --spice-rgb-main: 238,244,245;
+  --spice-main-elevated: #f7fafa; --spice-rgb-main-elevated: 247,250,250;
+  --spice-highlight: #ffffff; --spice-rgb-highlight: 255,255,255;
+  --spice-highlight-elevated: #ffffff; --spice-rgb-highlight-elevated: 255,255,255;
+  --spice-card: #dfe9eb; --spice-rgb-card: 223,233,235;
+  --spice-tab-active: #ffffff; --spice-rgb-tab-active: 255,255,255;
+  --spice-button: #1f6273; --spice-rgb-button: 31,98,115;
+  --spice-button-active: #17586a; --spice-rgb-button-active: 23,88,106;
+  --text-base: #12303f; --text-subdued: #2d5160; --text-bright-accent: #17586a;
+  --essential-base: #12303f; --essential-subdued: #44646f; --essential-bright-accent: #17586a;
+  --background-base: #eef4f5; --background-highlight: #ffffff; --background-press: #dfe9eb;
+  --background-elevated-base: #f7fafa; --background-elevated-highlight: #ffffff; --background-elevated-press: #dfe9eb;
+  --background-tinted-base: #ffffff80; --background-tinted-highlight: #ffffffb0; --background-tinted-press: #ffffff60;
+  color: #12303f;
+}
+.Root__globalNav { background: linear-gradient(#fbfdfd, #d5e1e4 48%, #afc3c9 52%, #dfe9eb) !important; }
+.Root__now-playing-bar { background: linear-gradient(#fbfdfd, #d5e1e4 46%, #b4c8ce 50%, #dfe9eb) !important; box-shadow: inset 0 1px 0 #ffffff; }
+.main-nowPlayingBar-container { background: transparent !important; }
+
+/* Panels */
+.Root__main-view { box-shadow: inset 0 1px 0 #ffffff26; }
+
+/* Round glass play buttons */
+.main-playButton-PlayButton > button > span, [data-testid="control-button-playpause"], [data-testid="control-button-playpause"] > span:first-child {
+  background: linear-gradient(#8fc6cf, #3f8a9a 48%, #226172 52%, #5aa6b3) !important;
+  color: #ffffff !important; box-shadow: inset 0 1px 0 #ffffffb0;
+}
+[data-testid="control-button-playpause"] svg { fill: #ffffff !important; }
+
+/* Song and volume bars */
+.progress-bar { --fg-color: #2b7587; --bg-color: #7f9ba4; --is-active-fg-color: #1f6273; }

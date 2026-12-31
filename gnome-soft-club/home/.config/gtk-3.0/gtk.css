@@ -1,0 +1,38 @@
+/* Soft Club for Thunar. The .thunar class is only on Thunar's own windows. */
+.thunar { background-color: #e9f0f2; color: #12303f; }
+.thunar headerbar, .thunar .titlebar {
+  background: linear-gradient(to bottom, #fbfdfd 0%, #d5e1e4 48%, #afc3c9 52%, #dfe9eb 100%);
+  color: #12303f; border-bottom: 1px solid #5f818c; box-shadow: inset 0 1px 0 white;
+}
+.thunar .titlebar:backdrop { background: linear-gradient(to bottom, #f3f7f7, #d9e3e6); }
+.thunar .titlebar .title { font-weight: 700; }
+.thunar menubar { background: #dfe9eb; color: #12303f; box-shadow: none; }
+.thunar menubar > menuitem:hover { background: linear-gradient(to bottom, #b5dbe0, #5a9dab 48%, #2b7587 52%, #6db3be); color: white; box-shadow: none; }
+.thunar toolbar { background: linear-gradient(to bottom, #dfe9eb, #cbd9dd); border-bottom: 1px solid #8aa5ae; padding: 4px; }
+.thunar toolbar button {
+  background: linear-gradient(to bottom, #ffffff, #dde8eb 48%, #b9ccd2 52%, #e9f1f3); color: #12303f;
+  border: 1px solid #7f9ba5; border-radius: 14px; box-shadow: inset 0 1px 0 white, 0 1px 1px rgba(10,35,45,0.2); margin: 0 1px;
+}
+.thunar toolbar button:hover { background: linear-gradient(to bottom, #ffffff, #e9f3f5 48%, #a9d0d7 52%, #dff1f4); }
+.thunar toolbar button:active, .thunar toolbar button:checked { background: linear-gradient(to bottom, #2b7587, #5a9dab); color: white; }
+.thunar toolbar button:disabled { color: #8fa6ae; background: #dbe5e8; box-shadow: none; }
+.thunar entry { background: linear-gradient(to bottom, #e3ebed, #ffffff 40%); color: #12303f; border: 1px solid #7f9ba5; border-radius: 14px; box-shadow: inset 0 1px 2px rgba(10,35,45,0.25); }
+.thunar entry:focus { border-color: #2b7587; box-shadow: 0 0 0 1px #2b7587; }
+.thunar .sidebar, .thunar .sidebar .view { background-color: #dbe6e9; color: #12303f; }
+.thunar .sidebar .view:selected, .thunar .view:selected, .thunar iconview:selected, .thunar treeview:selected {
+  background: linear-gradient(to bottom, #6db3be 0%, #3b8596 50%, #2b7587 100%); color: white;
+}
+.thunar .standard-view .view { background-color: #f8fbfb; color: #12303f; }
+.thunar paned > separator { background: #9db4bc; }
+.thunar statusbar { background: linear-gradient(to bottom, #dfe9eb, #c3d3d8); border-top: 1px solid #8aa5ae; }
+.thunar scrollbar { background: #e3ebed; }
+.thunar scrollbar slider { background: linear-gradient(to right, #9fc7cf, #4d8f9e); border-radius: 8px; }
+.thunar menu { background: #f3f7f8; color: #12303f; border: 1px solid #7f9ba5; }
+.thunar menu menuitem:hover { background: linear-gradient(to bottom, #b5dbe0, #5a9dab 48%, #2b7587 52%, #6db3be); color: white; }
+.thunar menubar > menuitem { padding: 3px 9px; }
+.thunar statusbar { color: #2d5160; }
+.thunar .standard-view .view:selected { color: white; }
+.thunar statusbar { margin: 0; padding: 3px 8px; }
+/* Right-click menus open outside the window, so this part reaches the menus of other GTK 3 apps too. */
+menu, .context-menu { background: #f3f7f8; color: #12303f; border: 1px solid #7f9ba5; }
+menu menuitem:hover { background: linear-gradient(to bottom, #b5dbe0, #5a9dab 48%, #2b7587 52%, #6db3be); color: white; }

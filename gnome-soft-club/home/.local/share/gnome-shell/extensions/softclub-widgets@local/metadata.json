@@ -1,0 +1,10 @@
+{
+  "uuid": "softclub-widgets@local",
+  "name": "Soft Club",
+  "description": "The whole Soft Club desktop: clock, Spotify record and vinyl selector, departure board, weather pass, system monitor, caption, focus timer, pager, flip phone, sticky notes, floppy disk switcher, top bar icons, volume bar, photos by time of day, silver pointer and sounds. Everything is set in one window.",
+  "settings-schema": "org.gnome.shell.extensions.softclub-widgets",
+  "shell-version": [
+    "51"
+  ],
+  "version-name": "13"
+}

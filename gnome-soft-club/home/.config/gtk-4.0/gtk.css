@@ -1,0 +1,14 @@
+window { --window-radius: 8px; }
+headerbar {
+  background: linear-gradient(to bottom, #fbfdfd 0%, #d5e1e4 48%, #afc3c9 52%, #dfe9eb 100%);
+  color: #12303f;
+  border-bottom: 1px solid #5f818c;
+  box-shadow: inset 0 1px 0 white;
+}
+headerbar .title { font-weight: 700; letter-spacing: -0.5px; }
+headerbar:backdrop { background: linear-gradient(to bottom, #f3f7f7, #d9e3e6); }
+button.suggested-action, switch:checked {
+  background: linear-gradient(to bottom, #b5dbe0 0%, #5a9dab 48%, #2b7587 52%, #6db3be 100%);
+  color: white;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.7), 0 1px 2px rgba(0,0,0,0.35);
+}
